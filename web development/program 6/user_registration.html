@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Smart Registration</title>
+<link rel="stylesheet" href="user_registration.css">
+</head>
+<body>
+<div class="glass">
+    <h2>Create Your Account</h2>
+    <form id="regForm" novalidate>
+        <div class="field">
+            <input type="text" id="name" required>
+            <label>Full Name</label>
+            <span id="nameMsg"></span>
+        </div>
+
+        <div class="field">
+            <input type="text" id="email" required>
+            <label>Email Address</label>
+            <span id="emailMsg"></span>
+        </div>
+
+        <div class="field">
+            <input type="number" id="age" required>
+            <label>Age</label>
+            <span id="ageMsg"></span>
+        </div>
+
+        <button type="submit" id="btn">Register</button>
+    </form>
+</div>
+<script src="user_registration.js"></script>
+</body>
+</html>
